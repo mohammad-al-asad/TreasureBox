@@ -1,4 +1,4 @@
 # Environment files & secrets
+.env
+.env.*
 !.env.example
-config.bat
-node_modules
