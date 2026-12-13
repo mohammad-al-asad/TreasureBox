@@ -28,12 +28,12 @@
     "typescript": "~6.0.3"
   },
   "scripts": {
-    "start": "expo start",
+    "start": "node initiate && expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
-    "build": "expo export",
-    "build:web": "expo export --platform web"
+    "build": "node initiate && expo export",
+    "build:web": "node initiate && expo export --platform web"
   },
   "private": true
 }
